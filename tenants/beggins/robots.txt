@@ -1,0 +1,6 @@
+# Century 21 Beggins recruiting site — joinc21beggins.com
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://joinc21beggins.com/sitemap.xml
